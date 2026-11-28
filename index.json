@@ -55,7 +55,7 @@
       "id": "ch_utils_tools",
       "name": "CH Custom Tools",
       "tagline": "Custom Blender tools",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "type": "add-on",
       "maintainer": "Centerhill",
       "license": [
@@ -66,9 +66,9 @@
         "3D View",
         "Object"
       ],
-      "archive_url": "./ch_utils_tools_ext_V1.4.0.zip",
-      "archive_size": 407034,
-      "archive_hash": "sha256:72969a8eb730fbdcffe4897834d17a10057698b6b7d3d5171220bdd9164e741f"
+      "archive_url": "./ch_utils_tools_ext_V1.4.1.zip",
+      "archive_size": 399988,
+      "archive_hash": "sha256:d43ce5c35b7fbb5d1cb34fa29fa3ee2935b889e667b0aa2831de45f7ba6b8102"
     },
     {
       "schema_version": "1.0.0",
