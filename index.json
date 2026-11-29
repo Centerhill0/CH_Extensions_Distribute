@@ -28,6 +28,26 @@
     },
     {
       "schema_version": "1.0.0",
+      "id": "ch_node_tools",
+      "name": "CH Node Tools",
+      "tagline": "Pie menus, interactive link tools, batch ops, PBR setup",
+      "version": "1.0.1",
+      "type": "add-on",
+      "maintainer": "Centerhill",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "5.3.0",
+      "tags": [
+        "Node",
+        "User Interface"
+      ],
+      "archive_url": "./ch_node_tools_ext_V1.0.1.zip",
+      "archive_size": 261597,
+      "archive_hash": "sha256:445546e17e0637f1436072be17a0ff3557133ec6c3eac73e64635e8ffe7743b7"
+    },
+    {
+      "schema_version": "1.0.0",
       "id": "ch_scene_helper",
       "name": "CH Scene Helper",
       "tagline": "Scene resource workshop for lights, cameras and materials",
