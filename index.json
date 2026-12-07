@@ -31,7 +31,7 @@
       "id": "ch_node_tools",
       "name": "CH Node Tools",
       "tagline": "Pie menus, interactive link tools, batch ops, PBR setup",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "type": "add-on",
       "maintainer": "Centerhill",
       "license": [
@@ -42,9 +42,9 @@
         "Node",
         "User Interface"
       ],
-      "archive_url": "./ch_node_tools_ext_V1.1.0.zip",
-      "archive_size": 254837,
-      "archive_hash": "sha256:98fa811250d01b132734fcd022cf1594b76350bff81ef86acb919f97740d638f"
+      "archive_url": "./ch_node_tools_ext_V1.1.1.zip",
+      "archive_size": 255548,
+      "archive_hash": "sha256:3357e52896dd89687a83446095b21907bcf5bd54dc5aa14735c3cbaf8331c05b"
     },
     {
       "schema_version": "1.0.0",
